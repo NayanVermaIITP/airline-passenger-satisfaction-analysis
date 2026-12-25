@@ -1,0 +1,9 @@
+Dashboard roadmap
+1. Data import and Power Query cleaning
+2. Data modelling
+3. DAX measures
+4. KPI cards
+5. Customer satisfaction analysis
+6. Service quality analysis
+7. Flight delay analysis
+8. Final dashboard formatting
